@@ -141,6 +141,7 @@ margin-top:50px;
 <a href="#about">About</a>
 <a href="#projects">Projects</a>
 </nav>
+</header>
 
 </header>
 
@@ -185,7 +186,7 @@ margin-top:50px;
 
 </section>
 
-<a class="linkedin" href="https://www.linkedin.com/in/wanas-s-alomari-47b20827a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"_blank">
+<a class="linkedin" href="https://www.linkedin.com/in/wanas-s-alomari-47b20827a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
 LinkedIn
 </a>
 
